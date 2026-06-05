@@ -1,6 +1,6 @@
 # windows-media-player
 
-[cite_start]一個基於 C# Windows Forms 開發的進階多媒體播放器。本專案為視窗程式設計 (II) 課程的多媒體播放練習，透過匯入強大的 Windows Media Player COM 元件，讓應用程式具備播放 MP4、WMV、AVI 等多種影音格式的能力。
+一個基於 C# Windows Forms 開發的進階多媒體播放器。本專案為視窗程式設計 (II) 課程的多媒體播放練習，透過匯入強大的 Windows Media Player COM 元件，讓應用程式具備播放 MP4、WMV、AVI 等多種影音格式的能力。
 
 ## 畫面截圖
 
